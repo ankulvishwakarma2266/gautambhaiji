@@ -1,573 +1,304 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Gautam Kumar Jha {OFFICIAL}</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<div id="bull-club-page">
 
 <style>
-*{
-    margin:0;
-    padding:0;
-    box-sizing:border-box;
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap');
+
+#bull-club-page,
+#bull-club-page * {
+  box-sizing: border-box;
 }
 
-body{
-    font-family:'Poppins',sans-serif;
-    background:#030817;
-    color:#fff;
-    overflow-x:hidden;
+#bull-club-page {
+  width: 100%;
+  min-height: 2100px;
+  margin: 0;
+  padding: 130px 20px 120px;
+  background: linear-gradient(145deg,#10223e,#07101d 65%,#030811);
+  color: #ffffff;
+  font-family: 'Poppins', sans-serif;
+  text-align: center;
+  overflow: hidden;
 }
 
-/* HEADER */
-.header{
-    position:sticky;
-    top:0;
-    z-index:999;
-    background:#111c31;
-    border-bottom:1px solid rgba(0,255,190,.15);
-    padding:17px 25px;
+#bull-club-page .bull-card {
+  width: 100%;
+  max-width: 850px;
+  margin: 0 auto;
+  padding: 45px 38px 50px;
+  background: linear-gradient(145deg,#10182c,#091222);
+  border: 3px solid #263348;
+  border-radius: 45px;
+  box-shadow: 0 20px 50px rgba(0,0,0,.35);
 }
 
-.header-inner{
-    max-width:1100px;
-    margin:auto;
-    display:flex;
-    align-items:center;
-    justify-content:space-between;
-    gap:10px;
+#bull-club-page .bull-logo {
+  width: 145px;
+  height: 145px;
+  border-radius: 50%;
+  border: 5px solid #e7bd28;
+  margin: 0 auto 25px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 33px;
+  font-weight: 600;
+  line-height: 1.3;
+  background: #0b1528;
+  overflow: hidden;
 }
 
-.brand{
-    display:flex;
-    align-items:center;
-    gap:12px;
+#bull-club-page .bull-logo span {
+  display: block;
 }
 
-.brand img{
-    width:65px;
-    height:65px;
-    border-radius:50%;
-    border:2px solid #00e5a0;
-    object-fit:cover;
+#bull-club-page .bull-badge {
+  display: inline-block;
+  padding: 15px 27px;
+  border-radius: 40px;
+  background: #142b4b;
+  color: #ffca29;
+  font-size: 24px;
+  font-weight: 800;
+  margin-bottom: 30px;
 }
 
-.brand-name{
-    font-family:'Playfair Display',serif;
-    font-size:21px;
-    font-weight:800;
+#bull-club-page .bull-subtitle {
+  font-size: 32px;
+  color: #e1e5ed;
+  margin: 0 0 20px;
+  line-height: 1.5;
+  font-weight: 500;
 }
 
-.trusted{
-    border:1px solid #006d65;
-    color:#00d9ae;
-    padding:11px 18px;
-    border-radius:30px;
-    font-size:14px;
-    font-weight:700;
-    white-space:nowrap;
+#bull-club-page .bull-heading {
+  font-size: 48px;
+  line-height: 1.35;
+  font-weight: 900;
+  color: #fff;
+  margin: 0 auto 25px;
 }
 
-/* HERO */
-.hero{
-    background:linear-gradient(145deg,#b5e9dd 0%,#83b8ae 48%,#526f70 100%);
-    text-align:center;
-    padding:45px 20px 65px;
+#bull-club-page .yellow {
+  color: #ffc321;
 }
 
-.hero-logo{
-    width:175px;
-    height:175px;
-    border-radius:50%;
-    object-fit:cover;
-    border:5px solid #00e5a0;
-    box-shadow:0 0 25px rgba(0,255,170,.5);
-    margin:0 auto 35px;
+#bull-club-page .bull-description {
+  font-size: 30px;
+  line-height: 1.5;
+  color: #d1d9e7;
+  margin: 0 0 35px;
 }
 
-.promise{
-    display:inline-block;
-    background:#101a30;
-    border:1px solid #00cba4;
-    border-radius:30px;
-    padding:11px 23px;
-    color:#00e5bd;
-    font-weight:600;
-    font-size:17px;
-    margin-bottom:25px;
+#bull-club-page .bull-feature {
+  width: 100%;
+  min-height: 90px;
+  display: flex;
+  align-items: center;
+  text-align: left;
+  padding: 22px 25px;
+  margin: 0 0 20px;
+  border-radius: 25px;
+  background: #102039;
+  border: 2px solid #1e314b;
+  color: #e7ebf3;
+  font-size: 27px;
+  font-weight: 600;
+  line-height: 1.5;
 }
 
-.hero h1{
-    font-size:36px;
-    line-height:1.42;
-    font-weight:800;
-    max-width:850px;
-    margin:0 auto 25px;
-    color:#fff;
+#bull-club-page .bull-telegram {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  width: 100%;
+  min-height: 125px;
+  margin: 35px auto 25px;
+  padding: 22px 12px;
+  border-radius: 30px;
+  background: linear-gradient(180deg,#08c956,#009a3c);
+  border: 3px solid #00c853;
+  box-shadow: 0 10px 28px rgba(0,220,80,.35);
+  color: white !important;
+  text-decoration: none !important;
+  font-size: 36px;
+  font-weight: 900;
+  line-height: 1.3;
+  transition: .2s;
 }
 
-.gradient-text{
-    background:linear-gradient(90deg,#00d69b,#00a9d9);
-    -webkit-background-clip:text;
-    background-clip:text;
-    color:transparent;
-    font-family:'Playfair Display',serif;
+#bull-club-page .bull-telegram:active {
+  transform: scale(.97);
 }
 
-.hero-description{
-    max-width:750px;
-    margin:0 auto;
-    color:#e0f0ec;
-    font-size:19px;
-    line-height:1.9;
+#bull-club-page .telegram-icon {
+  font-size: 46px;
 }
 
-/* TELEGRAM BUTTON */
-.join-button{
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    gap:18px;
-    max-width:680px;
-    width:100%;
-    margin:65px auto 22px;
-    padding:29px 15px;
-    border-radius:30px;
-    text-decoration:none;
-    color:#031322;
-    font-size:24px;
-    font-weight:800;
-    background:linear-gradient(100deg,#00d6a1,#00c5ed);
-    box-shadow:0 10px 30px rgba(0,225,190,.2);
-    transition:.3s;
+#bull-club-page .bull-instruction {
+  color: #aab9cf;
+  font-size: 25px;
+  line-height: 1.6;
+  margin: 20px 0 25px;
 }
 
-.join-button:hover{
-    transform:translateY(-4px);
-    box-shadow:0 15px 35px rgba(0,225,190,.35);
+#bull-club-page .bull-join {
+  font-size: 23px;
+  color: #c3cada;
+  margin: 0 0 25px;
 }
 
-.telegram-icon{
-    width:42px;
-    height:42px;
-    background:#031322;
-    border-radius:50%;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    flex-shrink:0;
+#bull-club-page .bull-sebi {
+  color: #8798b1;
+  font-size: 21px;
+  line-height: 1.8;
+  margin: 0;
 }
 
-.telegram-icon svg{
-    width:25px;
-    fill:#00d6bd;
-}
+@media(max-width:480px) {
+  #bull-club-page {
+    padding: 65px 10px 90px;
+    min-height: 1800px;
+  }
 
-.free-text{
-    color:#b6d4ce;
-    font-size:17px;
-}
+  #bull-club-page .bull-card {
+    padding: 30px 15px 35px;
+    border-radius: 30px;
+  }
 
-.free-text span{
-    color:#00dfb0;
-    font-weight:700;
-}
+  #bull-club-page .bull-logo {
+    width: 115px;
+    height: 115px;
+    font-size: 27px;
+  }
 
-/* BENEFITS */
-.benefits{
-    background:#111d32;
-    border:1px solid rgba(0,220,180,.25);
-    border-radius:28px;
-    max-width:900px;
-    margin:0 auto;
-    padding:35px;
-}
+  #bull-club-page .bull-badge {
+    font-size: 18px;
+    padding: 12px 14px;
+    margin-bottom: 23px;
+  }
 
-.section-title{
-    text-align:center;
-    font-size:22px;
-    font-weight:700;
-    margin-bottom:45px;
-}
+  #bull-club-page .bull-subtitle {
+    font-size: 24px;
+  }
 
-.benefit-card{
-    display:flex;
-    align-items:center;
-    gap:22px;
-    padding:24px;
-    margin-bottom:20px;
-    background:#0e1930;
-    border:1px solid #233149;
-    border-radius:22px;
-    transition:.3s;
-}
+  #bull-club-page .bull-heading {
+    font-size: 35px;
+    line-height: 1.35;
+  }
 
-.benefit-card:last-child{
-    margin-bottom:0;
-}
+  #bull-club-page .bull-description {
+    font-size: 23px;
+    margin-bottom: 27px;
+  }
 
-.benefit-card:hover{
-    border-color:#00cfa9;
-    transform:translateY(-3px);
-}
+  #bull-club-page .bull-feature {
+    min-height: 78px;
+    font-size: 20px;
+    padding: 17px 13px;
+    border-radius: 19px;
+    margin-bottom: 16px;
+  }
 
-.benefit-icon{
-    min-width:62px;
-    width:62px;
-    height:62px;
-    border-radius:16px;
-    display:flex;
-    align-items:center;
-    justify-content:center;
-    color:#00d9b0;
-    background:rgba(0,220,180,.09);
-    border:1px solid rgba(0,220,180,.2);
-    font-size:29px;
-}
+  #bull-club-page .bull-telegram {
+    min-height: 95px;
+    font-size: 25px;
+    border-radius: 23px;
+    gap: 10px;
+    padding: 15px 7px;
+  }
 
-.benefit-card:nth-of-type(3) .benefit-icon{
-    color:#00c9ed;
-    background:rgba(0,180,220,.1);
-}
+  #bull-club-page .telegram-icon {
+    font-size: 34px;
+  }
 
-.benefit-card h3{
-    font-size:20px;
-    margin-bottom:5px;
-    font-weight:700;
-}
+  #bull-club-page .bull-instruction {
+    font-size: 19px;
+  }
 
-.benefit-card p{
-    color:#9baec0;
-    font-size:17px;
-    line-height:1.65;
-}
+  #bull-club-page .bull-join {
+    font-size: 18px;
+  }
 
-/* DISCLAIMER */
-.disclaimer{
-    max-width:900px;
-    margin:42px auto;
-    padding:30px;
-    border:1px solid #253149;
-    border-radius:23px;
-    background:#070b20;
-}
-
-.disclaimer h3{
-    color:#ffc928;
-    font-size:19px;
-    margin-bottom:20px;
-}
-
-.disclaimer p{
-    color:#9ba9bd;
-    font-size:17px;
-    line-height:1.85;
-    margin-bottom:15px;
-}
-
-.disclaimer strong{
-    color:#aab9cd;
-}
-
-/* FOOTER */
-.footer{
-    text-align:center;
-    padding:35px 15px;
-    border-top:1px solid #202c40;
-    color:#9caabe;
-    background:#101b30;
-    font-size:16px;
-    line-height:2;
-}
-
-.footer strong{
-    font-family:'Playfair Display',serif;
-    color:#b9c4d2;
-}
-
-.footer a{
-    color:#9caabe;
-    text-decoration:none;
-    margin:0 10px;
-}
-
-/* MOBILE RESPONSIVE */
-@media(max-width:600px){
-
-    .header{
-        padding:14px 17px;
-    }
-
-    .brand img{
-        width:58px;
-        height:58px;
-    }
-
-    .brand-name{
-        font-size:17px;
-    }
-
-    .trusted{
-        font-size:11px;
-        padding:10px 12px;
-    }
-
-    .hero{
-        padding:42px 20px 55px;
-    }
-
-    .hero-logo{
-        width:165px;
-        height:165px;
-        margin-bottom:30px;
-    }
-
-    .promise{
-        font-size:15px;
-        padding:10px 15px;
-    }
-
-    .hero h1{
-        font-size:28px;
-        line-height:1.48;
-        margin-bottom:25px;
-    }
-
-    .hero-description{
-        font-size:17px;
-        line-height:2;
-    }
-
-    .join-button{
-        margin-top:65px;
-        padding:27px 10px;
-        border-radius:28px;
-        font-size:20px;
-        gap:13px;
-    }
-
-    .telegram-icon{
-        width:40px;
-        height:40px;
-    }
-
-    .free-text{
-        font-size:16px;
-    }
-
-    .benefits{
-        margin:0 28px;
-        padding:30px 20px;
-        border-radius:27px;
-    }
-
-    .section-title{
-        font-size:20px;
-        margin-bottom:45px;
-    }
-
-    .benefit-card{
-        padding:24px;
-        gap:15px;
-        border-radius:21px;
-    }
-
-    .benefit-icon{
-        min-width:61px;
-        width:61px;
-        height:61px;
-    }
-
-    .benefit-card h3{
-        font-size:18px;
-    }
-
-    .benefit-card p{
-        font-size:16px;
-    }
-
-    .disclaimer{
-        margin:42px 28px;
-        padding:28px;
-    }
-
-    .disclaimer h3{
-        font-size:17px;
-    }
-
-    .disclaimer p{
-        font-size:16px;
-    }
-
-    .footer{
-        font-size:15px;
-    }
+  #bull-club-page .bull-sebi {
+    font-size: 16px;
+  }
 }
 </style>
-</head>
 
-<body>
+<div class="bull-card">
 
-<!-- HEADER -->
-<header class="header">
-<div class="header-inner">
-
-<div class="brand">
-<img src="https://i.ibb.co/cS4TJCgL/gautam-jha-image.jpg" alt="Stock Learners Logo">
-<div class="brand-name">TRADE WITH GAUTAM JHA {STOC...</div>
+ <div class="seal">
+  <img src="https://i.ibb.co/j9s6JTLS/Gautam-dp.jpg" alt="Work From Home Job">
 </div>
 
-<div class="trusted">
-● TRUSTED COMMUNITY
-</div>
+<style>
+.seal {
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 20px auto;
+  border: 4px solid #ffffff;
+  box-shadow: 0 0 12px rgba(0,0,0,0.3);
+}
+
+.seal img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+</style>
+  <div class="bull-badge">
+    SEBI Registered Research Analyst
+  </div>
+
+  <p class="bull-subtitle">
+    Stop Following Random Tips.
+  </p>
+
+  <h1 class="bull-heading">
+    Get Daily <span class="yellow">GAUTAM &amp; JHA</span> Research Calls
+  </h1>
+
+  <p class="bull-description">
+    Live Trade Guide — Straight to Your Phone
+  </p>
+
+  <div class="bull-feature">
+    📈 Daily Market Research Before Market Opens
+  </div>
+
+  <div class="bull-feature">
+    🎯 Proper Entry • Target • Stoploss
+  </div>
+
+  <div class="bull-feature">
+    ⚡ Instant Alerts on Mobile
+  </div>
+
+  <a class="bull-telegram"
+     href="https://t.me/+KfjuyWhflMwyZTg9"
+     target="_blank">
+    <span class="telegram-icon">➤</span>
+    JOIN TELEGRAM CHANNEL
+  </a>
+
+  <p class="bull-instruction">
+    Tap the button → Telegram opens → Press <b>Join</b>
+  </p>
+
+  <p class="bull-join">
+    Join Now • Instant Access • Trade Smarter
+  </p>
+
+  <p class="bull-sebi">
+    SEBI Registration No. INH000013183<br>
+    Investment in securities market is subject to market risks.
+  </p>
 
 </div>
-</header>
-
-<!-- HERO SECTION -->
-<section class="hero">
-
-<img class="hero-logo"
-src="https://i.ibb.co/cS4TJCgL/gautam-jha-image.jpg"
-alt="Stock Learners">
-
-<div>
-<span class="promise">🛡 No False Promises, Only Real Learning</span>
 </div>
-
-<h1>
-Trading Me Consistent Profit Banana Chahte Hain?
-Phele Market Ki Asli Logic Samjhiye
-<span class="gradient-text">GAUTAM JHA.</span>
-Ke Sath!
-</h1>
-
-<p class="hero-description">
-Random tips aur blind trades ke chakkar me loss karna band karein.
-Proper risk management aur technical clarity ke sath market ko handle karna seekhein.
-</p>
-
-<!-- TELEGRAM JOIN BUTTON -->
-<a href="https://t.me/+KfjuyWhflMwyZTg9"
-class="join-button"
-target="_blank">
-
-<span class="telegram-icon">
-<svg viewBox="0 0 24 24">
-<path d="M9.04 15.47 8.7 20.2c.49 0 .7-.21.95-.46l2.28-2.18 4.73 3.46c.87.48 1.48.23 1.7-.81l3.09-14.5c.3-1.37-.5-1.9-1.34-1.55L1.62 11.12c-1.32.51-1.3 1.24-.23 1.57l4.73 1.47L17.1 7.1c.52-.34.99-.15.6.2z"/>
-</svg>
-</span>
-
-<span>JOIN TELEGRAM CHANNEL NOW</span>
-
-</a>
-
-<div class="free-text">
-<span>✓</span> 100% Free Community
-&nbsp; • &nbsp;
-<span>⚡</span> Instant Access
-</div>
-
-</section>
-
-<!-- BENEFITS SECTION -->
-<section class="benefits">
-
-<h2 class="section-title">
-AAPKO HUMARE SATH JUDNE PAR KYA FAYDA HOGA?
-</h2>
-
-<div class="benefit-card">
-<div class="benefit-icon">🎓</div>
-<div>
-<h3>Zero to Hero Concepts</h3>
-<p>Stock market ki complete ABCD bilkul simple aur clear bhasha me seekhein.</p>
-</div>
-</div>
-
-<div class="benefit-card">
-<div class="benefit-icon">📈</div>
-<div>
-<h3>Real Chart Breakdowns</h3>
-<p>Live market hours me chart movements aur important zones ki practical learning.</p>
-</div>
-</div>
-
-<div class="benefit-card">
-<div class="benefit-icon">👤</div>
-<div>
-<h3>Capital Safeguard Rules</h3>
-<p>Bina proper stop-loss ke trading na karne ki strict mental habit develop karein.</p>
-</div>
-</div>
-
-<div class="benefit-card">
-<div class="benefit-icon">💬</div>
-<div>
-<h3>Direct Guidance & Updates</h3>
-<p>Daily market observations aur valuable financial insights direct aap tak.</p>
-</div>
-</div>
-
-</section>
-
-<!-- SEBI DISCLAIMER -->
-<section class="disclaimer">
-
-<h3>⚠️ SEBI COMPLIANCE & RISK DISCLOSURE</h3>
-
-<p>
-Is Telegram channel par share kiya gaya saara content,
-images aur technical analysis sirf
-<strong>Educational & Information Purpose</strong>
-ke liye hai.
-</p>
-
-<p>
-Hum <strong>SEBI Registered Advisor/Analyst nahi hain.</strong>
-Hum koi paid advisory, stock tip, buy/sell call ya profit sharing commitment offer nahi karte.
-Financial markets me investment me risk hota hai.
-Apne financial decision se pehle certified advisor se consult karein.
-</p>
-Powered By Ankul Ad Agency
-</section>
-
-<!-- FOOTER -->
-<footer class="footer">
-
-<p>
-© 2026 <strong>GAUTAM KUMAR JHA.</strong>
-All Rights Reserved.
-</p>
-
-<p>
-<a href="#">Privacy Policy</a>
-•
-<a href="#">Terms of Service</a>
-•
-<a href="#">Disclaimer</a>
-</p>
-
-</footer>
-
-</body>
-<!-- Meta Pixel Code -->
-<script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
-fbq('init', '1681713773047523');
-fbq('track', 'PageView');
-</script>
-<noscript><img height="1" width="1" style="display:none"
-src="https://www.facebook.com/tr?id=1681713773047523&ev=PageView&noscript=1"
-/></noscript>
-<!-- End Meta Pixel Code -->
-</html>
